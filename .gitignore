@@ -1,0 +1,15 @@
+node_modules/
+.next/
+.next-build/
+out/
+data/*.db
+data/*.db-wal
+data/*.db-shm
+playwright-report/
+test-results/
+.env*.local
+*.tsbuildinfo
+next-env.d.ts
+test-results/
+.last-run.json
+docs/
